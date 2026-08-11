@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3択クイズアプリ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>3択クイズ</h1>
+      <div class="progress">
+        <span id="question-number">問題 1 / 3</span>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main id="quiz-area">
+      <p class="question" id="question-text"></p>
+      <div class="choices" id="choices"></div>
+      <p class="feedback" id="feedback"></p>
+      <button class="next-btn" id="next-btn" hidden>次の問題へ</button>
+    </main>
+
+    <main id="result-area" hidden>
+      <h2>結果発表</h2>
+      <p class="score" id="score-text"></p>
+      <p class="score-message" id="score-message"></p>
+      <button class="next-btn" id="retry-btn">もう一度挑戦する</button>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
